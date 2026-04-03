@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: rgb(103, 186, 242); 
+    overflow-x: hidden;
+}
+
+header {
+    background-color: rgb(103, 186, 242);
+    padding: 20px 40px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: opacity 0.3s;
+}
+
+nav ul li a:hover {
+    opacity: 0.8;
+}
+
+.hero {
+    /* Added quotes around URL and ensured proper shorthand syntax */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://i.pinimg.com/1200x/b8/22/49/b82249c13f749d2cf15fe706eb8e8937.jpg') no-repeat center center/cover;
+    height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 { font-size: 80px; }
+
+.btn {
+    display: inline-block;
+    background: #9e08a5;
+    color: rgb(255, 255, 255);
+    padding: 15px 30px;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn:hover {
+    background: #7a0680;
+    transform: scale(1.05);
+}
+
+.content {
+    padding: 60px 20px;
+    background: url('bg2.webp') no-repeat center center/cover;
+    text-align: center;
+}
+
+.box-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.box1, .box2, .box3 {
+    background-color: rgba(30, 69, 96, 0.8);
+    border: 3px solid rgb(13, 98, 147);
+    padding: 40px 20px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+.works {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.albums {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.character-card {
+    position: relative;
+    height: 450px;
+    width: 280px;
+    border-radius: 10px;
+    border: 2px solid #333;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+.musashi { background-image: url('https://i.pinimg.com/1200x/b8/22/49/b82249c13f749d2cf15fe706eb8e8937.jpg'); }
+.kojiro { background-image: url('https://i.pinimg.com/736x/6c/2b/7b/6c2b7be9da08feb899b84376542a88b4.jpg'); }
+.matahachi { background-image: url('https://i.pinimg.com/1200x/41/8e/b1/418eb1abc3b6231ebaedda36a5fde8d9.jpg'); }
+
+.name {
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.about {
+    /* Changed height from -600px to min-height and added background properties */
+    background: linear-gradient(rgba(59, 120, 169, 0.7), rgba(59, 120, 169, 0.7)), url('https://i.pinimg.com/736x/38/ee/31/38ee31258c81040d3f2b2fb791d522b7.jpg') no-repeat center center/cover;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 10%;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap; /* Ensures it works on smaller screens */
+}
+
+.about-text { flex: 1; text-align: left; }
+.about-text h2 { font-size: 40px; margin-bottom: 20px; color: white; }
+.about-text p { color: white; margin-bottom: 20px; line-height: 1.6; }
+
+.about-image { flex: 1; }
+.about-image img { width: 100%; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+.contact {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('vangoghmuseum.jpg') no-repeat center center/cover;
+    padding: 80px 20px;
+    color: white;
+}
+
+.contact-content {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border: 2px solid #3b78a9;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.4);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+footer p {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
